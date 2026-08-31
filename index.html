@@ -27,11 +27,46 @@ section{padding:95px 0;position:relative}.sectionHead{margin-bottom:32px}.kicker
 footer{padding:45px 0;border-top:1px solid var(--line);background:#01070d}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.footBrand{display:flex;align-items:center;gap:12px}.footBrand img{width:75px}.foot p{color:var(--muted);font-size:.75rem}
 @media(max-width:950px){.navlinks{display:none}.hero{background-position:62% center}.heroGrid,.sim,.photoGrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.cards,.vehicles{grid-template-columns:repeat(2,1fr)}.tech,.plans,.refs{grid-template-columns:1fr}.plan.featured{transform:none}.photo{min-height:360px}.miniPhotos{grid-template-columns:1fr 1fr}.miniPhotos .photo{min-height:220px}}
 @media(max-width:600px){.wrap{width:90%}.nav{height:65px}.brand img{width:58px;height:40px}.hero{min-height:auto;padding:105px 0 55px}.hero h1{font-size:clamp(2.5rem,13vw,4rem)}.hero p{font-size:.9rem}.stats,.cards,.vehicles,.miniPhotos{grid-template-columns:1fr}.stat{padding:12px}.scene{height:300px}.wall{width:55%}.car{width:80px}.distance{font-size:1.8rem}section{padding:70px 0}.photo{min-height:300px}.photo img{object-fit:cover}.btn{width:100%;text-align:center}}
+
+/* Diagrama del prototipo: solo modifica el visual del encabezado */
+.hero-diagram{
+  padding:14px;
+  min-height:500px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:10px;
+  background:linear-gradient(145deg,rgba(7,30,45,.95),rgba(2,16,27,.98));
+  border:1px solid rgba(36,217,232,.35);
+  box-shadow:0 0 0 1px rgba(36,217,232,.04),0 22px 70px rgba(0,0,0,.35),inset 0 0 45px rgba(36,217,232,.035);
+}
+.diagram-label{font-size:.72rem;letter-spacing:.14em;font-weight:800;color:#7af7ff;padding:2px 6px 6px}
+.diagram-label .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#59e6a0;box-shadow:0 0 12px #59e6a0;margin-right:7px}
+.hero-diagram-img{
+  width:100%;
+  height:auto;
+  max-height:470px;
+  object-fit:contain;
+  object-position:center;
+  display:block;
+  border-radius:12px;
+  background:#fff;
+  padding:6px;
+  box-sizing:border-box;
+}
+.diagram-caption{font-size:.72rem;color:#a8bcc9;text-align:center;padding:3px 4px 2px}
+@media(max-width:900px){.hero-diagram{min-height:0}.hero-diagram-img{max-height:420px}}
+@media(max-width:600px){.hero-diagram{padding:10px}.hero-diagram-img{max-height:330px;padding:4px}.diagram-label{font-size:.62rem}.diagram-caption{font-size:.65rem}}
+
 </style>
 </head>
 <body>
 <nav><div class="wrap nav"><a class="brand" href="#inicio"><img src="assets/logo-condutech.png" alt="Logo CONDUtech"><span>CONDUtech</span></a><div class="navlinks"><a href="#inicio">INICIO</a><a href="#simulador">SIMULADOR</a><a href="#prototipo">PROTOTIPO</a><a href="#tecnologia">TECNOLOGÍA</a><a href="#vehiculos">VEHÍCULOS</a><a href="#haas">MODELO HaaS</a></div></div></nav>
-<header id="inicio" class="hero"><div class="wrap heroGrid"><div><span class="eyebrow">AUTOTECH · SEGURIDAD ACTIVA</span><h1>INNOVACIÓN QUE <span>ANTICIPA.</span><br>SEGURIDAD QUE PROTEGE.</h1><p>CONDUtech es un sistema de asistencia sensorial que integra sensores ultrasónicos e infrarrojos para detectar obstáculos y generar alertas al conductor.</p><div class="actions"><a class="btn primary" href="#simulador">PROBAR SIMULADOR →</a><a class="btn" href="#prototipo">VER PROTOTIPO REAL ↗</a></div><div class="stats"><div class="stat"><b>98,5%</b><small>Efectividad de fusión</small></div><div class="stat"><b>39 ms</b><small>Respuesta IR</small></div><div class="stat"><b>2–240 cm</b><small>Rango del sistema</small></div><div class="stat"><b>n = 31</b><small>Muestra del proyecto</small></div></div></div><div class="panel" style="padding:12px"><img src="assets/page1.png" alt="Visual tecnológico de CONDUtech" style="width:100%;height:470px;object-fit:cover;border-radius:10px;display:block"></div></div></header>
+<header id="inicio" class="hero"><div class="wrap heroGrid"><div><span class="eyebrow">AUTOTECH · SEGURIDAD ACTIVA</span><h1>INNOVACIÓN QUE <span>ANTICIPA.</span><br>SEGURIDAD QUE PROTEGE.</h1><p>CONDUtech es un sistema de asistencia sensorial que integra sensores ultrasónicos e infrarrojos para detectar obstáculos y generar alertas al conductor.</p><div class="actions"><a class="btn primary" href="#simulador">PROBAR SIMULADOR →</a><a class="btn" href="#prototipo">VER PROTOTIPO REAL ↗</a></div><div class="stats"><div class="stat"><b>98,5%</b><small>Efectividad de fusión</small></div><div class="stat"><b>39 ms</b><small>Respuesta IR</small></div><div class="stat"><b>2–240 cm</b><small>Rango del sistema</small></div><div class="stat"><b>n = 31</b><small>Muestra del proyecto</small></div></div></div><div class="panel hero-diagram" aria-label="Diagrama del circuito del prototipo CONDUtech">
+  <div class="diagram-label"><span class="dot"></span> DIAGRAMA DEL PROTOTIPO</div>
+  <img src="assets/circuito-condutech.png" alt="Diagrama del circuito del prototipo CONDUtech con Arduino, sensor ultrasónico, motores y batería" class="hero-diagram-img">
+  <div class="diagram-caption">Arduino + sensor ultrasónico + motores + alimentación</div>
+</div></div></header>
 <section id="simulador"><div class="wrap"><div class="sectionHead"><div class="kicker">01 · EXPERIENCIA INTERACTIVA</div><h2>¿Puedes detectar el obstáculo?</h2><p>Mueve el sensor. El límite de seguridad es <strong>40 cm</strong> y el recorrido máximo de esta simulación es de <strong>240 cm</strong>.</p></div><div class="sim"><div class="panel simPanel"><div class="simTop"><h3>📡 DISTANCIA DEL OBSTÁCULO</h3><div id="distance" class="distance safe">240 cm</div></div><input id="distanceRange" class="slider" type="range" min="0" max="240" value="240" step="1"><div class="scale"><span>0 cm</span><span>40 cm</span><span>120 cm</span><span>240 cm</span></div><div id="status" class="status safe"><strong>🟢 SE PUEDE AVANZAR</strong><span>La distancia es superior a 40 cm. El sistema permite continuar.</span></div></div><div class="panel simPanel"><div id="scene" class="scene"><span class="sceneLabel">VISTA DEL VEHÍCULO</span><div class="road"></div><div id="wall" class="wall"></div><div id="beam" class="sensorBeam"></div><div id="car" class="car"></div></div></div></div></div></section>
 <section id="prototipo"><div class="wrap"><div class="sectionHead"><div class="kicker">02 · EVIDENCIA REAL</div><h2>Del circuito al prototipo.</h2><p>Estas fotografías muestran el trabajo de montaje del prototipo: ruedas, controlador, protoboard, alimentación y conexiones electrónicas.</p></div><div class="photoGrid"><div class="photo panel"><img src="assets/IMG_20260813_151617_003.jpg" alt="Prototipo CONDUtech durante el montaje"><div class="photoCaption"><strong>PROTOTIPO EN MONTAJE</strong><p>Integración de motor, rueda y controlador.</p></div></div><div class="miniPhotos"><div class="photo panel"><img src="assets/IMG_20260813_154058_090.jpg" alt="Cableado y protoboard del prototipo"><div class="photoCaption"><strong>ELECTRÓNICA</strong><p>Protoboard, alimentación y conexiones.</p></div></div><div class="photo panel"><img src="assets/page14.png" alt="Referencia visual del proyecto"><div class="photoCaption"><strong>DISEÑO DEL SISTEMA</strong><p>Referencia visual de la propuesta.</p></div></div></div></div></div></section>
 <section id="tecnologia"><div class="wrap"><div class="sectionHead"><div class="kicker">03 · TECNOLOGÍA</div><h2>Dos sensores. Una estrategia.</h2><p>La propuesta combina las fortalezas del ultrasonido y del infrarrojo para ampliar el rango y mejorar la respuesta.</p></div><div class="tech"><div class="card panel"><div class="chip">📡</div><h3>HC-SR04</h3><p>Sensor ultrasónico. En las pruebas del proyecto se reporta un rango de 0,10 a 4,00 m, con efectividad de 95,0%.</p><span class="tag">ALCANCE</span></div><div class="card panel"><div class="chip">🔎</div><h3>Sharp IR</h3><p>Sensor infrarrojo. Rango de 0,02 a 0,80 m y tiempo de respuesta reportado de 39 ms.</p><span class="tag">RAPIDEZ</span></div><div class="card panel"><div class="chip">🧠</div><h3>Fusión sensorial</h3><p>La combinación propuesta alcanza una efectividad reportada de 98,5% y busca reducir zonas de incertidumbre.</p><span class="tag">DECISIÓN</span></div></div></div></section>
